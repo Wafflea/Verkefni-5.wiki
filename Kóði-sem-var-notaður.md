@@ -1,6 +1,7 @@
 
 # servo sweeper kóði:
-```C/* Sweep
+ ```C
+/* Sweep
  by BARRAGAN <http://barraganstudio.com>
  This example code is in the public domain.
 
